@@ -85,7 +85,7 @@ packets in random order
 ## Installation
 
 ```
-git clone https://github.com/fica99/FileTransfer.git
+git clone https://github.com/ficarolls/FileTransfer.git
 cd FileTransfer
 make
 ```
